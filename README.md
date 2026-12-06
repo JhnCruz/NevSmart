@@ -157,13 +157,11 @@ npm test
 
 ### 1. Hospedar con HTTPS (gratis)
 
-**GitHub Pages**: sube la carpeta a un repositorio → Settings → Pages → *Deploy from branch* (`main`, `/root`). Quedará en `https://TU-USUARIO.github.io/nevsmart/`.
-
-Alternativas: Azure Static Web Apps, Netlify o Cloudflare Pages. Todas las rutas son relativas, así que funciona en una subcarpeta sin cambios.
+**Render** (ya configurado en `render.yaml`, ver «Publicar en Render»). Alternativas: GitHub Pages, Azure Static Web Apps, Netlify o Cloudflare Pages; todas las rutas son relativas, así que funciona en una subcarpeta sin cambios.
 
 ### 2. Antes de publicar
 
-- [ ] En `privacidad.html` reemplaza `[tu correo de contacto]`.
+- [x] Correo de contacto en `privacidad.html`: nevsmart964@gmail.com.
 - [ ] Revisa nombre y descripción en `manifest.webmanifest`.
 - [ ] Sube `VERSION` en `sw.js` en cada actualización.
 

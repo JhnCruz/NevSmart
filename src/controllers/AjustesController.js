@@ -3,7 +3,7 @@ import { Hoja } from '../views/Hoja.js';
 import { toast } from '../core/dom.js';
 import { hoyISO } from '../core/dates.js';
 
-export const VERSION = '1.1.0';
+export const VERSION = '1.3.0';
 
 export class AjustesController extends Controller {
   mostrar() {

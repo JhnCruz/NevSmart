@@ -73,6 +73,8 @@ async function iniciar() {
     navigator.serviceWorker?.controller?.postMessage('actualizar-widgets');
   });
 
+  // Pide al navegador no borrar la nevera si falta espacio (se ignora si no hay soporte).
+  navigator.storage?.persist?.().catch(() => {});
   await model.cargar();
   recibirProtocolo();
 
