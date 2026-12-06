@@ -1,0 +1,43 @@
+{
+  "nota": "Datos de ejemplo. 'hace' = días desde que se guardó (relativo a hoy). Si no se indica 'fechaEn', la fecha se calcula con el catálogo. 'fechaEn' = días desde hoy hasta la fecha de la etiqueta.",
+  "alimentos": [
+    { "id": "platano", "zona": "despensa", "madurez": "maduro", "hace": 3, "cantidad": 5 },
+    { "id": "jitomate", "zona": "refrigerador", "madurez": "punto", "hace": 5, "cantidad": 6 },
+    { "id": "espinaca", "zona": "refrigerador", "hace": 3, "cantidad": 1 },
+    { "id": "pollo", "zona": "refrigerador", "hace": 1, "cantidad": 1.5 },
+    { "id": "aguacate", "zona": "despensa", "madurez": "punto", "hace": 0, "cantidad": 3 },
+    { "id": "fresa", "zona": "refrigerador", "madurez": "punto", "hace": 5, "cantidad": 250, "notas": "Revisar, algunas se ven blandas" },
+    { "id": "cebolla", "zona": "despensa", "hace": 4, "cantidad": 3 },
+    { "id": "zanahoria", "zona": "refrigerador", "hace": 2, "cantidad": 4 },
+    { "id": "manzana", "zona": "refrigerador", "hace": 7, "cantidad": 4 },
+    { "id": "mango", "zona": "despensa", "madurez": "verde", "hace": 1, "cantidad": 2 },
+    { "id": "limon", "zona": "refrigerador", "hace": 3, "cantidad": 8 },
+    { "id": "chile", "zona": "refrigerador", "hace": 6, "cantidad": 5 },
+    { "id": "cilantro", "zona": "refrigerador", "hace": 4, "cantidad": 1 },
+    { "id": "huevo", "zona": "refrigerador", "hace": 6, "cantidad": 12, "tipoFecha": "preferente", "fechaEn": 18 },
+    { "id": "leche", "zona": "refrigerador", "hace": 2, "cantidad": 1, "estado": "cortado", "tipoFecha": "caducidad", "fechaEn": 3 },
+    { "id": "yogur", "zona": "refrigerador", "hace": 9, "cantidad": 4, "tipoFecha": "preferente", "fechaEn": -1 },
+    { "id": "queso-amarillo", "zona": "refrigerador", "hace": 10, "cantidad": 400, "tipoFecha": "caducidad", "fechaEn": 20 },
+    { "id": "crema", "zona": "refrigerador", "hace": 4, "cantidad": 200, "estado": "cortado", "tipoFecha": "caducidad", "fechaEn": 2 },
+    { "id": "tortilla", "zona": "refrigerador", "hace": 1, "cantidad": 1 },
+    { "id": "arroz-cocido", "zona": "refrigerador", "estado": "cocinado", "hace": 2, "cantidad": 3, "notas": "Sobró de la comida del miércoles" },
+    { "id": "salsa", "zona": "refrigerador", "hace": 1, "cantidad": 300 },
+    { "id": "carne-molida", "zona": "congelador", "hace": 20, "cantidad": 1 },
+    { "id": "camaron", "zona": "congelador", "hace": 40, "cantidad": 0.5 },
+    { "id": "frutos-rojos", "zona": "congelador", "hace": 10, "cantidad": 500 },
+    { "id": "pan", "zona": "despensa", "hace": 2, "cantidad": 1, "tipoFecha": "preferente", "fechaEn": 4 },
+    { "id": "pasta", "zona": "despensa", "hace": 30, "cantidad": 2, "tipoFecha": "preferente", "fechaEn": 240 },
+    { "id": "atun", "zona": "despensa", "hace": 60, "cantidad": 3, "tipoFecha": "preferente", "fechaEn": 700 }
+  ],
+  "historial": [
+    { "id": "brocoli", "motivo": "consumido", "hace": 1 },
+    { "id": "calabacita", "motivo": "consumido", "hace": 2 },
+    { "id": "res", "motivo": "consumido", "hace": 2 },
+    { "id": "lechuga", "motivo": "echado-a-perder", "hace": 3 },
+    { "id": "papaya", "motivo": "consumido", "hace": 3 },
+    { "id": "pepino", "motivo": "consumido", "hace": 3 },
+    { "id": "bolillo", "motivo": "echado-a-perder", "hace": 4 },
+    { "id": "jamon", "motivo": "consumido", "hace": 4 },
+    { "id": "champinon", "motivo": "consumido", "hace": 5 }
+  ]
+}

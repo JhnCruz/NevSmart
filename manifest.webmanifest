@@ -1,0 +1,183 @@
+{
+  "id": "./",
+  "name": "NevSmart — Tu nevera inteligente",
+  "short_name": "NevSmart",
+  "description": "Registra los alimentos de tu nevera, recibe avisos antes de que caduquen, calcula la vida útil de frutas, verduras y carnes, y descubre recetas para aprovechar lo que tienes.",
+  "lang": "es-MX",
+  "dir": "ltr",
+  "start_url": "./#/inicio",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#EFE9DD",
+  "theme_color": "#EFE9DD",
+  "categories": [
+    "food",
+    "lifestyle",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/screenshots/escritorio-inicio.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Resumen de tu nevera y alimentos por usar primero"
+    },
+    {
+      "src": "assets/screenshots/escritorio-recetas.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Recetas que aprovechan lo que está por caducar"
+    },
+    {
+      "src": "assets/screenshots/movil-inicio.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "NevSmart en el móvil"
+    },
+    {
+      "src": "assets/screenshots/movil-agregar.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Agregar un alimento con vida útil estimada"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Agregar alimento",
+      "short_name": "Agregar",
+      "description": "Registra un alimento nuevo en tu nevera",
+      "url": "./#/agregar",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Por vencer",
+      "short_name": "Por vencer",
+      "description": "Lo que debes usar primero",
+      "url": "./#/inicio",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Mi nevera",
+      "short_name": "Nevera",
+      "description": "Todo lo que tienes guardado, por zona",
+      "url": "./#/inventario",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Ver recetas",
+      "short_name": "Recetas",
+      "description": "Recetas con lo que está por vencer",
+      "url": "./#/recetas",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "./compartir",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "protocol_handlers": [
+    {
+      "protocol": "web+nevsmart",
+      "url": "./?protocolo=%s"
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "widgets": [
+    {
+      "name": "NevSmart: por vencer",
+      "short_name": "Por vencer",
+      "description": "Los alimentos que debes usar primero, con los días que les quedan.",
+      "tag": "por-vencer",
+      "template": "por-vencer",
+      "ms_ac_template": "widgets/por-vencer.json",
+      "data": "widgets/por-vencer-datos.json",
+      "type": "application/json",
+      "screenshots": [
+        {
+          "src": "widgets/captura-widget.png",
+          "sizes": "600x400",
+          "label": "Widget Por vencer de NevSmart"
+        }
+      ],
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ],
+      "auth": false,
+      "update": 21600,
+      "multiple": false
+    }
+  ],
+  "edge_side_panel": {
+    "preferred_width": 400
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "basicos": ["sal", "aceite", "pimienta", "azúcar", "agua"],
+  "recetas": [
+    {
+      "id": "licuado-platano", "nombre": "Licuado de plátano y avena", "icono": "🥤", "tiempo": 5, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "platano", "cantidad": "2 pzas" }, { "id": "leche", "cantidad": "500 ml" }, { "id": "avena", "cantidad": "4 cdas", "opcional": true }
+      ],
+      "pasos": ["Pela los plátanos; si están muy maduros, mejor: el licuado queda más dulce.", "Licúa todo con un poco de hielo si lo quieres frío.", "Sirve de inmediato."]
+    },
+    {
+      "id": "pan-platano", "nombre": "Pan de plátano casero", "icono": "🍞", "tiempo": 60, "porciones": 8, "dificultad": "media",
+      "ingredientes": [
+        { "id": "platano", "cantidad": "3 pzas muy maduras" }, { "id": "huevo", "cantidad": "2 pzas" }, { "id": "mantequilla", "cantidad": "80 g" }, { "id": "avena", "cantidad": "1 taza (o harina)" }
+      ],
+      "pasos": ["Precalienta el horno a 180 °C.", "Machaca los plátanos y mézclalos con los huevos, la mantequilla derretida y media taza de azúcar.", "Añade la avena molida (o harina) con una cucharadita de polvo para hornear.", "Hornea en molde engrasado 45–50 min, hasta que un palillo salga limpio."]
+    },
+    {
+      "id": "smoothie-frutos", "nombre": "Smoothie de fresa y yogur", "icono": "🍓", "tiempo": 5, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "fresa", "cantidad": "200 g" }, { "id": "yogur", "cantidad": "1 taza" }, { "id": "platano", "cantidad": "1 pza", "opcional": true }, { "id": "frutos-rojos", "cantidad": "1 puño", "opcional": true }
+      ],
+      "pasos": ["Lava y descabeza las fresas.", "Licúa con el yogur y el resto de la fruta.", "Ajusta la textura con un chorrito de leche o agua."]
+    },
+    {
+      "id": "ensalada-frutas", "nombre": "Ensalada de frutas con yogur", "icono": "🥗", "tiempo": 10, "porciones": 4, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "manzana", "cantidad": "1 pza" }, { "id": "papaya", "cantidad": "1/4 pza" }, { "id": "melon", "cantidad": "1/4 pza", "opcional": true }, { "id": "platano", "cantidad": "1 pza" }, { "id": "yogur", "cantidad": "1 taza" }, { "id": "avena", "cantidad": "al gusto", "opcional": true }
+      ],
+      "pasos": ["Corta la fruta en cubos.", "Mezcla con el yogur.", "Termina con avena o granola por encima."]
+    },
+    {
+      "id": "agua-fresca", "nombre": "Agua fresca de fruta", "icono": "🧉", "tiempo": 10, "porciones": 6, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "sandia", "cantidad": "3 tazas en cubos", "opcional": true }, { "id": "melon", "cantidad": "3 tazas en cubos", "opcional": true }, { "id": "pina", "cantidad": "3 tazas en cubos", "opcional": true }, { "id": "limon", "cantidad": "1 pza" }
+      ],
+      "alMenos": 1,
+      "pasos": ["Licúa la fruta que tengas con un litro de agua.", "Cuela si prefieres sin pulpa y añade el jugo de limón.", "Endulza al gusto y completa con agua fría y hielo."]
+    },
+    {
+      "id": "guacamole", "nombre": "Guacamole", "icono": "🥑", "tiempo": 10, "porciones": 4, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "aguacate", "cantidad": "3 pzas" }, { "id": "jitomate", "cantidad": "1 pza" }, { "id": "cebolla", "cantidad": "1/4 pza" }, { "id": "cilantro", "cantidad": "un puño", "opcional": true }, { "id": "chile", "cantidad": "1 pza", "opcional": true }, { "id": "limon", "cantidad": "1 pza" }
+      ],
+      "pasos": ["Machaca los aguacates con sal.", "Pica finamente jitomate, cebolla, chile y cilantro.", "Mezcla todo con el jugo de limón y sirve de inmediato."]
+    },
+    {
+      "id": "salsa-roja", "nombre": "Salsa roja asada", "icono": "🌶️", "tiempo": 15, "porciones": 6, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "jitomate", "cantidad": "4 pzas" }, { "id": "chile", "cantidad": "2–3 pzas" }, { "id": "cebolla", "cantidad": "1/4 pza" }, { "id": "ajo", "cantidad": "1 diente" }
+      ],
+      "pasos": ["Asa en comal jitomates, chiles, cebolla y ajo hasta que tengan manchas negras.", "Licúa con sal y un poco de agua.", "Guárdala en frasco: dura unos 5 días en refrigeración."]
+    },
+    {
+      "id": "huevos-mexicana", "nombre": "Huevos a la mexicana", "icono": "🍳", "tiempo": 10, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "huevo", "cantidad": "4 pzas" }, { "id": "jitomate", "cantidad": "1 pza" }, { "id": "cebolla", "cantidad": "1/4 pza" }, { "id": "chile", "cantidad": "1 pza" }, { "id": "tortilla", "cantidad": "para acompañar", "opcional": true }
+      ],
+      "pasos": ["Pica jitomate, cebolla y chile.", "Sofríe la cebolla y el chile en aceite; añade el jitomate.", "Agrega los huevos batidos con sal y mueve hasta que cuajen."]
+    },
+    {
+      "id": "omelette-verduras", "nombre": "Omelette de verduras", "icono": "🍳", "tiempo": 12, "porciones": 1, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "huevo", "cantidad": "2–3 pzas" }, { "id": "espinaca", "cantidad": "1 puño", "opcional": true }, { "id": "champinon", "cantidad": "50 g", "opcional": true }, { "id": "pimiento", "cantidad": "1/4 pza", "opcional": true }, { "id": "queso-amarillo", "cantidad": "30 g", "opcional": true }
+      ],
+      "pasos": ["Saltea las verduras que tengas.", "Vierte los huevos batidos con sal sobre ellas, a fuego bajo.", "Cuando cuaje, añade el queso, dobla y sirve."]
+    },
+    {
+      "id": "chilaquiles", "nombre": "Chilaquiles rojos", "icono": "🍽️", "tiempo": 25, "porciones": 3, "dificultad": "media",
+      "ingredientes": [
+        { "id": "tortilla", "cantidad": "12 pzas (mejor si están duras)" }, { "id": "jitomate", "cantidad": "3 pzas" }, { "id": "chile", "cantidad": "2 pzas" }, { "id": "cebolla", "cantidad": "1/2 pza" }, { "id": "crema", "cantidad": "al gusto", "opcional": true }, { "id": "queso-fresco", "cantidad": "al gusto", "opcional": true }, { "id": "huevo", "cantidad": "2 pzas", "opcional": true }
+      ],
+      "pasos": ["Corta las tortillas en triángulos y fríelas u hornéalas hasta que queden crujientes.", "Licúa jitomate, chile, un trozo de cebolla y sal; cocina la salsa 10 min.", "Baña los totopos en la salsa justo antes de servir.", "Termina con crema, queso, cebolla y, si quieres, huevo estrellado."]
+    },
+    {
+      "id": "molletes", "nombre": "Molletes", "icono": "🥖", "tiempo": 15, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "bolillo", "cantidad": "2 pzas" }, { "id": "frijol-cocido", "cantidad": "1 taza" }, { "id": "queso-amarillo", "cantidad": "100 g" }, { "id": "salsa", "cantidad": "al gusto", "opcional": true }
+      ],
+      "pasos": ["Parte los bolillos a la mitad y unta frijoles.", "Cubre con queso y gratina en horno o comal tapado.", "Sirve con pico de gallo o salsa."]
+    },
+    {
+      "id": "sincronizadas", "nombre": "Sincronizadas", "icono": "🫓", "tiempo": 10, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "tortilla-harina", "cantidad": "4 pzas" }, { "id": "jamon", "cantidad": "4 rebanadas" }, { "id": "queso-amarillo", "cantidad": "100 g" }, { "id": "aguacate", "cantidad": "1 pza", "opcional": true }
+      ],
+      "pasos": ["Rellena una tortilla con jamón y queso y tapa con otra.", "Calienta en comal por ambos lados hasta que el queso se derrita.", "Corta en triángulos y acompaña con aguacate o salsa."]
+    },
+    {
+      "id": "quesadillas-champi", "nombre": "Quesadillas de champiñones", "icono": "🍄", "tiempo": 15, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "tortilla", "cantidad": "6 pzas" }, { "id": "champinon", "cantidad": "200 g" }, { "id": "queso-amarillo", "cantidad": "120 g" }, { "id": "cebolla", "cantidad": "1/4 pza" }, { "id": "ajo", "cantidad": "1 diente" }, { "id": "chile", "cantidad": "1 pza", "opcional": true }
+      ],
+      "pasos": ["Saltea cebolla, ajo y chile; añade los champiñones fileteados y sal.", "Rellena las tortillas con queso y el guiso.", "Dóralas en comal hasta que el queso se funda."]
+    },
+    {
+      "id": "tacos-pollo", "nombre": "Tinga de pollo", "icono": "🌮", "tiempo": 40, "porciones": 4, "dificultad": "media",
+      "ingredientes": [
+        { "id": "pollo", "cantidad": "500 g" }, { "id": "jitomate", "cantidad": "3 pzas" }, { "id": "cebolla", "cantidad": "1 pza" }, { "id": "ajo", "cantidad": "1 diente" }, { "id": "tortilla", "cantidad": "para servir" }, { "id": "crema", "cantidad": "al gusto", "opcional": true }
+      ],
+      "pasos": ["Cuece el pollo en agua con sal, ajo y un trozo de cebolla; deshébralo.", "Fríe cebolla en rodajas hasta acitronar.", "Agrega jitomate licuado (con chipotle si tienes) y el pollo; cocina 10 min.", "Sirve en tostadas o tacos con crema."]
+    },
+    {
+      "id": "pollo-verduras", "nombre": "Pollo salteado con verduras", "icono": "🍗", "tiempo": 25, "porciones": 3, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "pollo", "cantidad": "400 g" }, { "id": "brocoli", "cantidad": "1 pza", "opcional": true }, { "id": "pimiento", "cantidad": "1 pza", "opcional": true }, { "id": "zanahoria", "cantidad": "1 pza", "opcional": true }, { "id": "calabacita", "cantidad": "1 pza", "opcional": true }, { "id": "ajo", "cantidad": "2 dientes" }, { "id": "arroz-cocido", "cantidad": "para acompañar", "opcional": true }
+      ],
+      "alMenos": 3,
+      "pasos": ["Corta el pollo en tiras y dóralo con sal y pimienta.", "Añade el ajo y las verduras en trozos; saltea a fuego alto 6–8 min.", "Sirve con arroz."]
+    },
+    {
+      "id": "caldo-pollo", "nombre": "Caldo de pollo con verduras", "icono": "🍲", "tiempo": 60, "porciones": 6, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "pollo", "cantidad": "800 g" }, { "id": "zanahoria", "cantidad": "2 pzas" }, { "id": "calabacita", "cantidad": "2 pzas" }, { "id": "papa", "cantidad": "2 pzas" }, { "id": "elote", "cantidad": "1 pza", "opcional": true }, { "id": "cebolla", "cantidad": "1/2 pza" }, { "id": "ajo", "cantidad": "2 dientes" }, { "id": "cilantro", "cantidad": "unas ramas", "opcional": true }
+      ],
+      "pasos": ["Hierve el pollo con cebolla, ajo y sal unos 30 min, retirando la espuma.", "Añade papa y zanahoria; 10 min después, calabacita y elote.", "Cocina hasta que todo esté suave y termina con cilantro y limón."]
+    },
+    {
+      "id": "picadillo", "nombre": "Picadillo", "icono": "🥘", "tiempo": 30, "porciones": 4, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "carne-molida", "cantidad": "500 g" }, { "id": "papa", "cantidad": "2 pzas" }, { "id": "zanahoria", "cantidad": "2 pzas" }, { "id": "jitomate", "cantidad": "2 pzas" }, { "id": "cebolla", "cantidad": "1/2 pza" }, { "id": "ajo", "cantidad": "1 diente" }
+      ],
+      "pasos": ["Dora la carne con cebolla y ajo.", "Agrega papa y zanahoria en cubos pequeños.", "Añade jitomate licuado y un poco de agua; cocina tapado 15 min hasta que la papa esté suave."]
+    },
+    {
+      "id": "albondigas", "nombre": "Albóndigas en caldillo", "icono": "🍲", "tiempo": 45, "porciones": 4, "dificultad": "media",
+      "ingredientes": [
+        { "id": "carne-molida", "cantidad": "500 g" }, { "id": "huevo", "cantidad": "1 pza" }, { "id": "arroz", "cantidad": "3 cdas", "opcional": true }, { "id": "jitomate", "cantidad": "4 pzas" }, { "id": "cebolla", "cantidad": "1/2 pza" }, { "id": "ajo", "cantidad": "1 diente" }, { "id": "zanahoria", "cantidad": "1 pza", "opcional": true }
+      ],
+      "pasos": ["Mezcla la carne con el huevo, el arroz crudo, sal y pimienta; forma bolitas.", "Licúa jitomate, cebolla y ajo; sofríe y añade dos tazas de agua.", "Cuando hierva, agrega las albóndigas y la zanahoria; cocina 25 min."]
+    },
+    {
+      "id": "bistec-mexicana", "nombre": "Bistec a la mexicana", "icono": "🥩", "tiempo": 25, "porciones": 3, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "res", "cantidad": "500 g" }, { "id": "jitomate", "cantidad": "3 pzas" }, { "id": "cebolla", "cantidad": "1/2 pza" }, { "id": "chile", "cantidad": "2 pzas" }, { "id": "frijol-cocido", "cantidad": "para acompañar", "opcional": true }
+      ],
+      "pasos": ["Corta el bistec en tiras y dóralo con sal.", "Añade cebolla, chile y jitomate picados.", "Cocina 10 min a fuego medio y acompaña con frijoles y tortillas."]
+    },
+    {
+      "id": "cerdo-verde", "nombre": "Cerdo en salsa verde con nopales", "icono": "🌵", "tiempo": 50, "porciones": 4, "dificultad": "media",
+      "ingredientes": [
+        { "id": "cerdo", "cantidad": "600 g" }, { "id": "nopal", "cantidad": "4 pzas" }, { "id": "chile", "cantidad": "2 pzas" }, { "id": "cebolla", "cantidad": "1/2 pza" }, { "id": "ajo", "cantidad": "1 diente" }, { "id": "cilantro", "cantidad": "un puño", "opcional": true }
+      ],
+      "pasos": ["Cuece la carne en trozos con sal, ajo y cebolla.", "Cuece los nopales en tiras por separado y escúrrelos.", "Licúa tomate verde (o jitomate) con chile y cilantro; sofríe y junta con la carne y los nopales."]
+    },
+    {
+      "id": "pescado-ajo", "nombre": "Pescado al mojo de ajo", "icono": "🐟", "tiempo": 20, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "pescado", "cantidad": "2 filetes" }, { "id": "ajo", "cantidad": "4 dientes" }, { "id": "mantequilla", "cantidad": "30 g" }, { "id": "limon", "cantidad": "1 pza" }, { "id": "arroz-cocido", "cantidad": "para acompañar", "opcional": true }
+      ],
+      "pasos": ["Salpimienta los filetes.", "Dora el ajo en rodajas con mantequilla y un chorrito de aceite.", "Cocina el pescado 3–4 min por lado y báñalo con el ajo y jugo de limón."]
+    },
+    {
+      "id": "camarones-ajo", "nombre": "Camarones al ajillo", "icono": "🦐", "tiempo": 15, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "camaron", "cantidad": "400 g" }, { "id": "ajo", "cantidad": "5 dientes" }, { "id": "chile", "cantidad": "1 pza", "opcional": true }, { "id": "limon", "cantidad": "1 pza" }, { "id": "mantequilla", "cantidad": "20 g", "opcional": true }
+      ],
+      "pasos": ["Dora el ajo picado y el chile en aceite a fuego bajo.", "Sube el fuego y agrega los camarones con sal.", "En 3–4 min, cuando cambien de color, termina con limón."]
+    },
+    {
+      "id": "ensalada-atun", "nombre": "Ensalada de atún", "icono": "🥗", "tiempo": 10, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "atun", "cantidad": "2 latas" }, { "id": "jitomate", "cantidad": "1 pza" }, { "id": "cebolla", "cantidad": "1/4 pza" }, { "id": "pepino", "cantidad": "1 pza", "opcional": true }, { "id": "lechuga", "cantidad": "unas hojas", "opcional": true }, { "id": "limon", "cantidad": "1 pza" }, { "id": "aguacate", "cantidad": "1 pza", "opcional": true }
+      ],
+      "pasos": ["Escurre el atún.", "Mezcla con verduras picadas, limón, sal y pimienta.", "Sirve sobre lechuga, en tostadas o galletas."]
+    },
+    {
+      "id": "pasta-jitomate", "nombre": "Pasta en salsa de jitomate", "icono": "🍝", "tiempo": 25, "porciones": 4, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "pasta", "cantidad": "1 paquete" }, { "id": "jitomate", "cantidad": "4 pzas" }, { "id": "ajo", "cantidad": "2 dientes" }, { "id": "cebolla", "cantidad": "1/4 pza" }, { "id": "queso-amarillo", "cantidad": "al gusto", "opcional": true }, { "id": "champinon", "cantidad": "150 g", "opcional": true }
+      ],
+      "pasos": ["Cuece la pasta en agua con sal.", "Licúa jitomate, ajo y cebolla; cocina la salsa 10 min con sal.", "Mezcla con la pasta y sirve con queso."]
+    },
+    {
+      "id": "pasta-cremosa", "nombre": "Pasta cremosa con espinacas", "icono": "🍝", "tiempo": 20, "porciones": 3, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "pasta", "cantidad": "1 paquete" }, { "id": "espinaca", "cantidad": "1 manojo" }, { "id": "crema", "cantidad": "200 ml" }, { "id": "ajo", "cantidad": "1 diente" }, { "id": "queso-amarillo", "cantidad": "50 g", "opcional": true }, { "id": "tocino", "cantidad": "4 tiras", "opcional": true }
+      ],
+      "pasos": ["Cuece la pasta.", "Dora el ajo (y el tocino si tienes), añade las espinacas hasta que se marchiten.", "Agrega la crema y el queso; mezcla con la pasta escurrida."]
+    },
+    {
+      "id": "arroz-rojo", "nombre": "Arroz rojo", "icono": "🍚", "tiempo": 30, "porciones": 4, "dificultad": "media",
+      "ingredientes": [
+        { "id": "arroz", "cantidad": "1 taza" }, { "id": "jitomate", "cantidad": "2 pzas" }, { "id": "cebolla", "cantidad": "1/4 pza" }, { "id": "ajo", "cantidad": "1 diente" }, { "id": "zanahoria", "cantidad": "1 pza", "opcional": true }
+      ],
+      "pasos": ["Fríe el arroz en aceite hasta que esté dorado.", "Licúa jitomate, cebolla y ajo con 2 tazas de agua y sal; agrégalo.", "Añade la zanahoria en cubos, tapa y cocina a fuego bajo 20 min."]
+    },
+    {
+      "id": "arroz-frito", "nombre": "Arroz frito con verduras", "icono": "🍳", "tiempo": 15, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "arroz-cocido", "cantidad": "2 tazas (mejor de un día antes)" }, { "id": "huevo", "cantidad": "2 pzas" }, { "id": "zanahoria", "cantidad": "1 pza", "opcional": true }, { "id": "pimiento", "cantidad": "1/2 pza", "opcional": true }, { "id": "cebolla", "cantidad": "1/4 pza" }, { "id": "jamon", "cantidad": "100 g", "opcional": true }
+      ],
+      "pasos": ["Saltea las verduras picadas a fuego alto.", "Añade el arroz cocido y mueve hasta que se dore.", "Haz un hueco, revuelve ahí los huevos y mezcla todo; sazona con salsa de soya si tienes."]
+    },
+    {
+      "id": "crema-verduras", "nombre": "Crema de verduras", "icono": "🥣", "tiempo": 30, "porciones": 4, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "calabacita", "cantidad": "2 pzas", "opcional": true }, { "id": "brocoli", "cantidad": "1 pza", "opcional": true }, { "id": "coliflor", "cantidad": "1/2 pza", "opcional": true }, { "id": "zanahoria", "cantidad": "2 pzas", "opcional": true }, { "id": "papa", "cantidad": "1 pza", "opcional": true }, { "id": "cebolla", "cantidad": "1/4 pza" }, { "id": "leche", "cantidad": "1 taza", "opcional": true }
+      ],
+      "alMenos": 2,
+      "pasos": ["Cuece las verduras con cebolla en agua con sal hasta que estén suaves.", "Licúa con parte del agua de cocción y la leche.", "Calienta de nuevo y ajusta la sal. Ideal para verduras que ya están algo blandas."]
+    },
+    {
+      "id": "calabacitas-crema", "nombre": "Calabacitas con elote y crema", "icono": "🌽", "tiempo": 20, "porciones": 3, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "calabacita", "cantidad": "3 pzas" }, { "id": "elote", "cantidad": "1 pza" }, { "id": "jitomate", "cantidad": "1 pza" }, { "id": "cebolla", "cantidad": "1/4 pza" }, { "id": "crema", "cantidad": "100 ml", "opcional": true }, { "id": "queso-fresco", "cantidad": "al gusto", "opcional": true }
+      ],
+      "pasos": ["Sofríe la cebolla y el jitomate picados.", "Añade calabacita en cubos y granos de elote con sal; tapa 10 min.", "Termina con crema y queso desmoronado."]
+    },
+    {
+      "id": "ensalada-verde", "nombre": "Ensalada verde con aderezo de limón", "icono": "🥬", "tiempo": 10, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "lechuga", "cantidad": "1/2 pza" }, { "id": "pepino", "cantidad": "1 pza", "opcional": true }, { "id": "jitomate", "cantidad": "1 pza", "opcional": true }, { "id": "aguacate", "cantidad": "1 pza", "opcional": true }, { "id": "zanahoria", "cantidad": "1 pza", "opcional": true }, { "id": "limon", "cantidad": "1 pza" }
+      ],
+      "pasos": ["Lava y desinfecta la lechuga; córtala con las manos.", "Añade el resto de las verduras en rodajas.", "Aliña con limón, aceite, sal y pimienta justo antes de servir."]
+    },
+    {
+      "id": "frijoles-charros", "nombre": "Frijoles charros", "icono": "🫘", "tiempo": 30, "porciones": 4, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "frijol-cocido", "cantidad": "3 tazas con caldo" }, { "id": "tocino", "cantidad": "4 tiras" }, { "id": "salchicha", "cantidad": "3 pzas", "opcional": true }, { "id": "jitomate", "cantidad": "2 pzas" }, { "id": "cebolla", "cantidad": "1/2 pza" }, { "id": "chile", "cantidad": "1 pza" }, { "id": "cilantro", "cantidad": "unas ramas", "opcional": true }
+      ],
+      "pasos": ["Fríe el tocino y la salchicha en trozos.", "Añade cebolla, chile y jitomate picados; sofríe 5 min.", "Incorpora los frijoles con su caldo y cocina 15 min; termina con cilantro."]
+    },
+    {
+      "id": "tostadas-tinga-sobras", "nombre": "Tacos dorados de sobras", "icono": "🌮", "tiempo": 20, "porciones": 3, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "sobras", "cantidad": "2 tazas (guisado o carne)" }, { "id": "tortilla", "cantidad": "12 pzas" }, { "id": "lechuga", "cantidad": "para servir", "opcional": true }, { "id": "crema", "cantidad": "al gusto", "opcional": true }, { "id": "salsa", "cantidad": "al gusto", "opcional": true }
+      ],
+      "pasos": ["Calienta las tortillas para que no se rompan y rellénalas con las sobras.", "Enróllalas y dóralas en aceite o al horno.", "Sirve con lechuga, crema y salsa."]
+    },
+    {
+      "id": "avena-fruta", "nombre": "Avena cocida con fruta", "icono": "🥣", "tiempo": 10, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "avena", "cantidad": "1 taza" }, { "id": "leche", "cantidad": "2 tazas" }, { "id": "platano", "cantidad": "1 pza", "opcional": true }, { "id": "manzana", "cantidad": "1 pza", "opcional": true }, { "id": "frutos-rojos", "cantidad": "1 puño", "opcional": true }
+      ],
+      "pasos": ["Cuece la avena en la leche a fuego bajo 5–7 min, moviendo.", "Endulza al gusto y añade canela si tienes.", "Sirve con la fruta picada encima."]
+    },
+    {
+      "id": "sandwich-atun", "nombre": "Sándwich de atún o jamón", "icono": "🥪", "tiempo": 8, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "pan", "cantidad": "4 rebanadas" }, { "id": "atun", "cantidad": "1 lata", "opcional": true }, { "id": "jamon", "cantidad": "4 rebanadas", "opcional": true }, { "id": "jitomate", "cantidad": "1 pza", "opcional": true }, { "id": "lechuga", "cantidad": "unas hojas", "opcional": true }, { "id": "queso-amarillo", "cantidad": "2 rebanadas", "opcional": true }
+      ],
+      "alMenos": 2,
+      "pasos": ["Prepara el relleno: atún escurrido con limón y sal, o jamón con queso.", "Arma el sándwich con jitomate y lechuga.", "Tuéstalo en sartén si lo prefieres caliente."]
+    },
+    {
+      "id": "tofu-salteado", "nombre": "Tofu salteado con verduras", "icono": "🥢", "tiempo": 20, "porciones": 2, "dificultad": "fácil",
+      "ingredientes": [
+        { "id": "tofu", "cantidad": "1 paquete" }, { "id": "brocoli", "cantidad": "1/2 pza", "opcional": true }, { "id": "pimiento", "cantidad": "1 pza", "opcional": true }, { "id": "zanahoria", "cantidad": "1 pza", "opcional": true }, { "id": "ajo", "cantidad": "1 diente" }, { "id": "arroz-cocido", "cantidad": "para acompañar", "opcional": true }
+      ],
+      "alMenos": 3,
+      "pasos": ["Seca el tofu con papel, córtalo en cubos y dóralo en aceite.", "Saltea ajo y verduras a fuego alto.", "Junta todo, sazona y sirve con arroz."]
+    }
+  ]
+}

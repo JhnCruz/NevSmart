@@ -1,0 +1,578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T08:54:01.777Z",
+  "title": "Design System: NevSmart",
+  "extensions": {
+    "colorMeta": {
+      "caja-carton": {
+        "role": "neutral",
+        "displayName": "Cartón de caja",
+        "canonical": "#EFE9DD",
+        "oklch": "oklch(93.5% 0.017 84.6)",
+        "dark": "#171412",
+        "tonalRamp": [
+          "#0D0B07",
+          "#28251D",
+          "#464138",
+          "#666156",
+          "#878277",
+          "#A9A49A",
+          "#CCC9C2",
+          "#EFEEEC"
+        ]
+      },
+      "ficha-cartulina": {
+        "role": "neutral",
+        "displayName": "Cartulina",
+        "canonical": "#FFFDF8",
+        "oklch": "oklch(99.4% 0.007 88.6)",
+        "dark": "#23201C",
+        "tonalRamp": [
+          "#0C0B09",
+          "#262522",
+          "#43423E",
+          "#63615D",
+          "#84827E",
+          "#A6A5A1",
+          "#CAC9C6",
+          "#EFEEED"
+        ]
+      },
+      "filete-renglon": {
+        "role": "neutral",
+        "displayName": "Filete de renglón",
+        "canonical": "#E6DDCC",
+        "oklch": "oklch(90.0% 0.025 83.4)",
+        "dark": "#39322B",
+        "tonalRamp": [
+          "#0E0B05",
+          "#2A2419",
+          "#484133",
+          "#686051",
+          "#8A8172",
+          "#ACA496",
+          "#CEC8BE",
+          "#F0EEEB"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#1F2A2E",
+        "oklch": "oklch(27.6% 0.017 222.1)",
+        "dark": "#F2EBE1",
+        "tonalRamp": [
+          "#070C0E",
+          "#1E272A",
+          "#384448",
+          "#576468",
+          "#78858A",
+          "#9BA7AC",
+          "#C2CBCE",
+          "#ECEFF0"
+        ]
+      },
+      "tinta-secundaria": {
+        "role": "neutral",
+        "displayName": "Tinta secundaria",
+        "canonical": "#605A50",
+        "oklch": "oklch(47.0% 0.018 80.6)",
+        "dark": "#B9AFA1",
+        "tonalRamp": [
+          "#0D0B07",
+          "#29241D",
+          "#474138",
+          "#666056",
+          "#888177",
+          "#AAA49A",
+          "#CDC8C2",
+          "#F0EEEC"
+        ]
+      },
+      "tapa-jitomate": {
+        "role": "primary",
+        "displayName": "Jitomate esmaltado",
+        "canonical": "#B83A22",
+        "oklch": "oklch(53.0% 0.166 32.9)",
+        "dark": "#B83A22",
+        "tonalRamp": [
+          "#270000",
+          "#570000",
+          "#840000",
+          "#AB2D15",
+          "#D3533B",
+          "#F37F67",
+          "#FFB19F",
+          "#FFE7E0"
+        ],
+        "note": "Oscurecido desde #C8402E del contrato por contraste; es también --accion y --urgente."
+      },
+      "tapa-texto": {
+        "role": "primary",
+        "displayName": "Texto de tapa",
+        "canonical": "#FFF4EE",
+        "oklch": "oklch(97.4% 0.014 50.8)",
+        "dark": "#FFF1EA",
+        "tonalRamp": [
+          "#0E0A08",
+          "#2A2320",
+          "#49403B",
+          "#685F5A",
+          "#8A807B",
+          "#ACA39E",
+          "#CEC8C4",
+          "#F0EEED"
+        ]
+      },
+      "tapa-tenue": {
+        "role": "primary",
+        "displayName": "Tapa tenue",
+        "canonical": "#FFE2D6",
+        "oklch": "oklch(93.3% 0.036 43.8)",
+        "dark": "#F4C9B9",
+        "tonalRamp": [
+          "#120805",
+          "#322019",
+          "#533C32",
+          "#735B51",
+          "#967C71",
+          "#B79F95",
+          "#D6C5BE",
+          "#F3EDEA"
+        ]
+      },
+      "accion-honda": {
+        "role": "primary",
+        "displayName": "Jitomate hondo",
+        "canonical": "#962C17",
+        "oklch": "oklch(45.4% 0.145 33.1)",
+        "dark": "#CC4429",
+        "tonalRamp": [
+          "#240000",
+          "#520000",
+          "#7D1000",
+          "#A33924",
+          "#CA5C46",
+          "#EA856F",
+          "#FDB5A5",
+          "#FFE8E2"
+        ]
+      },
+      "enlace-ladrillo": {
+        "role": "primary",
+        "displayName": "Ladrillo de enlace",
+        "canonical": "#A8341D",
+        "oklch": "oklch(49.5% 0.156 33.1)",
+        "dark": "#FF9A82",
+        "tonalRamp": [
+          "#250000",
+          "#540000",
+          "#810200",
+          "#A7331C",
+          "#CF5840",
+          "#EE826B",
+          "#FFB3A2",
+          "#FFE7E1"
+        ],
+        "note": "En oscuro #FF9A82 es también --urgente-legible: todo texto rojo sobre fondo oscuro."
+      },
+      "mostaza": {
+        "role": "secondary",
+        "displayName": "Mostaza",
+        "canonical": "#F2C14E",
+        "oklch": "oklch(83.4% 0.141 85.4)",
+        "dark": "#E9B949",
+        "tonalRamp": [
+          "#190500",
+          "#3E1B00",
+          "#633700",
+          "#855800",
+          "#A87A00",
+          "#C89E3B",
+          "#E2C688",
+          "#F7EED9"
+        ]
+      },
+      "mostaza-honda": {
+        "role": "secondary",
+        "displayName": "Mostaza honda",
+        "canonical": "#E3AD2F",
+        "oklch": "oklch(77.8% 0.146 83.5)",
+        "dark": "#F5C95C",
+        "tonalRamp": [
+          "#1B0400",
+          "#401900",
+          "#663500",
+          "#885600",
+          "#AC7800",
+          "#CC9D35",
+          "#E5C586",
+          "#F8EDD8"
+        ]
+      },
+      "mostaza-suave": {
+        "role": "secondary",
+        "displayName": "Mostaza suave",
+        "canonical": "#FCEFC9",
+        "oklch": "oklch(95.3% 0.051 91.4)",
+        "dark": "#3A2F16",
+        "tonalRamp": [
+          "#100B00",
+          "#2D2409",
+          "#4C4120",
+          "#6C603F",
+          "#8E825F",
+          "#AFA585",
+          "#D0C9B3",
+          "#F1EEE7"
+        ]
+      },
+      "sep-refrigerador": {
+        "role": "tertiary",
+        "displayName": "Azul cielo de refrigerador",
+        "canonical": "#A9CDEE",
+        "oklch": "oklch(83.3% 0.060 246.3)",
+        "dark": "#34506A",
+        "tonalRamp": [
+          "#010C18",
+          "#0D273D",
+          "#254560",
+          "#446582",
+          "#6486A5",
+          "#8AA9C5",
+          "#B7CCE0",
+          "#E8F0F7"
+        ]
+      },
+      "sep-congelador": {
+        "role": "tertiary",
+        "displayName": "Lila-gris de congelador",
+        "canonical": "#CEC8EC",
+        "oklch": "oklch(84.9% 0.050 292.9)",
+        "dark": "#46405F",
+        "tonalRamp": [
+          "#0C0916",
+          "#262138",
+          "#433D5A",
+          "#625C7C",
+          "#837D9E",
+          "#A5A0BF",
+          "#C9C6DC",
+          "#EEEDF5"
+        ]
+      },
+      "sep-despensa": {
+        "role": "tertiary",
+        "displayName": "Pistache de despensa",
+        "canonical": "#AFD9BB",
+        "oklch": "oklch(84.7% 0.061 153.9)",
+        "dark": "#355744",
+        "tonalRamp": [
+          "#010F05",
+          "#0D2C19",
+          "#264B33",
+          "#456C51",
+          "#668D72",
+          "#8CAF96",
+          "#B8D1BE",
+          "#E8F1EB"
+        ]
+      },
+      "fresco": {
+        "role": "tertiary",
+        "displayName": "Verde fresco",
+        "canonical": "#2F7A4C",
+        "oklch": "oklch(52.0% 0.104 153.6)",
+        "dark": "#7FCB98",
+        "tonalRamp": [
+          "#001102",
+          "#00300E",
+          "#005126",
+          "#267245",
+          "#4B9465",
+          "#76B68A",
+          "#AAD6B6",
+          "#E4F3E8"
+        ]
+      },
+      "pronto": {
+        "role": "tertiary",
+        "displayName": "Ámbar pronto",
+        "canonical": "#8F5F00",
+        "oklch": "oklch(52.4% 0.111 74.7)",
+        "dark": "#F0C05A",
+        "tonalRamp": [
+          "#190500",
+          "#3E1A00",
+          "#633600",
+          "#855600",
+          "#A97729",
+          "#C99C5C",
+          "#E3C499",
+          "#F8EDDE"
+        ]
+      },
+      "pronto-borde": {
+        "role": "tertiary",
+        "displayName": "Contorno mostaza del sello",
+        "canonical": "#D69A1B",
+        "oklch": "oklch(72.6% 0.145 79.3)",
+        "dark": "#C99631",
+        "tonalRamp": [
+          "#1C0400",
+          "#431700",
+          "#693200",
+          "#8B5300",
+          "#AF7500",
+          "#CF9B39",
+          "#E8C387",
+          "#FAEDD8"
+        ]
+      },
+      "vencido": {
+        "role": "tertiary",
+        "displayName": "Gris vencido",
+        "canonical": "#7A746B",
+        "oklch": "oklch(56.2% 0.015 78.2)",
+        "dark": "#958C80",
+        "tonalRamp": [
+          "#0D0B07",
+          "#29241E",
+          "#474139",
+          "#666058",
+          "#878178",
+          "#AAA49C",
+          "#CCC8C2",
+          "#F0EEEC"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Titular de Inicio: qué usar primero."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "h1 de Mi nevera, Recetas y Ajustes."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "h2 de sección y de estados vacíos."
+      },
+      "title-sm": {
+        "displayName": "Title-sm",
+        "purpose": "h3, nombres de receta y texto de pestañas."
+      },
+      "sello": {
+        "displayName": "Sello",
+        "purpose": "Cifra del sello de fecha; 1.95rem pronto, 2.2rem urgente."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto general, Segoe nativo de Windows."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Cabeceras de columna de la tabla de inventario, en mayúsculas."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sombra-ficha",
+        "value": "0 1px 0 rgb(120 90 50 / .10), 0 12px 28px -18px rgb(90 55 25 / .45)",
+        "dark": "0 1px 0 rgb(0 0 0 / .4), 0 14px 30px -18px rgb(0 0 0 / .8)",
+        "purpose": "Toda superficie de cartulina y el canto de la pila."
+      },
+      {
+        "name": "sombra-hoja",
+        "value": "0 24px 60px -20px rgb(40 20 10 / .5)",
+        "purpose": "Hoja de diálogo; velo rgb(40 22 14 / .45)."
+      },
+      {
+        "name": "sombra-aviso",
+        "value": "0 14px 30px -12px rgb(0 0 0 / .45)",
+        "purpose": "Aviso breve con deshacer."
+      }
+    ],
+    "motion": [
+      {
+        "name": "salida",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Curva única de todas las transiciones."
+      },
+      {
+        "name": "estado",
+        "value": ".2s",
+        "purpose": "Hover y foco de botones, campos, renglones y navegación."
+      },
+      {
+        "name": "pestana",
+        "value": ".28s",
+        "purpose": "Levantar la pestaña separadora elegida."
+      },
+      {
+        "name": "hoja-abrir",
+        "value": ".32s; from translateY(18px) rotate(-.6deg), opacity 0",
+        "purpose": "Entrada de la hoja de diálogo como papel."
+      },
+      {
+        "name": "reduccion",
+        "value": "prefers-reduced-motion: sin transiciones ni animaciones",
+        "purpose": "Accesibilidad."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "formulario-compacto",
+        "value": "520px"
+      },
+      {
+        "name": "hoja-centrada",
+        "value": "600px"
+      },
+      {
+        "name": "tabla",
+        "value": "760px"
+      },
+      {
+        "name": "receta-columnas",
+        "value": "860px"
+      },
+      {
+        "name": "tapa-lateral",
+        "value": "900px"
+      },
+      {
+        "name": "inicio-dos-columnas",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón primario",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción principal en jitomate esmaltado.",
+      "html": "<button class=\"ds-boton\">Guardar alimento</button>",
+      "css": ".ds-boton { display:inline-flex; align-items:center; min-height:44px; padding:0 18px; border:1.5px solid var(--accion,#B83A22); border-radius:10px; background:var(--accion,#B83A22); color:#fff; font:650 1rem \"Segoe UI Variable Text\",\"Segoe UI\",system-ui,sans-serif; cursor:pointer; transition:background-color .2s cubic-bezier(.16,1,.3,1), transform .2s cubic-bezier(.16,1,.3,1); } .ds-boton:hover { background:var(--accion-2,#962C17); border-color:var(--accion-2,#962C17); } .ds-boton:active { transform:translateY(1px); } .ds-boton:focus-visible { outline:2px solid var(--accion,#B83A22); outline-offset:2px; }"
+    },
+    {
+      "name": "Botón contorno",
+      "kind": "button",
+      "refersTo": "button-contorno",
+      "description": "Acción secundaria sobre cartulina.",
+      "html": "<button class=\"ds-boton-contorno\">Ver con datos de ejemplo</button>",
+      "css": ".ds-boton-contorno { display:inline-flex; align-items:center; min-height:44px; padding:0 18px; border:1.5px solid color-mix(in srgb, #605A50 45%, transparent); border-radius:10px; background:#FFFDF8; color:#1F2A2E; font:650 1rem \"Segoe UI Variable Text\",\"Segoe UI\",system-ui,sans-serif; cursor:pointer; transition:border-color .2s cubic-bezier(.16,1,.3,1); } .ds-boton-contorno:hover { border-color:#1F2A2E; } .ds-boton-contorno:focus-visible { outline:2px solid #B83A22; outline-offset:2px; }"
+    },
+    {
+      "name": "Agregar alimento",
+      "kind": "button",
+      "refersTo": "button-agregar",
+      "description": "El único botón mostaza: agregar desde la tapa.",
+      "html": "<a class=\"ds-agregar\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"#1F2A2E\" stroke-width=\"2.6\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg>Agregar alimento</a>",
+      "css": ".ds-agregar { display:inline-flex; align-items:center; gap:12px; padding:10px 14px; border-radius:10px; background:#F2C14E; color:#1F2A2E; font:700 .98rem \"Segoe UI Variable Text\",\"Segoe UI\",system-ui,sans-serif; text-decoration:none; transition:background-color .2s cubic-bezier(.16,1,.3,1); } .ds-agregar:hover { background:#E3AD2F; } .ds-agregar:focus-visible { outline:2px solid #B83A22; outline-offset:2px; }"
+    },
+    {
+      "name": "Campo",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Entrada de cartulina con halo jitomate al enfocar.",
+      "html": "<input class=\"ds-entrada\" placeholder=\"Jitomate, leche, tortillas…\">",
+      "css": ".ds-entrada { width:100%; min-height:46px; padding:0 12px; background:#FFFDF8; color:#1F2A2E; border:1.5px solid #E6DDCC; border-radius:10px; font:1rem \"Segoe UI Variable Text\",\"Segoe UI\",system-ui,sans-serif; transition:border-color .2s cubic-bezier(.16,1,.3,1); } .ds-entrada:hover { border-color:color-mix(in srgb,#605A50 50%,transparent); } .ds-entrada:focus { outline:0; border-color:#B83A22; box-shadow:0 0 0 3px color-mix(in srgb,#B83A22 22%,transparent); } .ds-entrada::placeholder { color:#605A50; }"
+    },
+    {
+      "name": "Pestañas separadoras",
+      "kind": "custom",
+      "refersTo": "pestana",
+      "description": "Filtros por zona como separadores físicos; la elegida se funde con la ficha.",
+      "html": "<div class=\"ds-pestanas\"><button class=\"ds-pestana\" aria-pressed=\"true\">Todas<span class=\"n\">12</span></button><button class=\"ds-pestana\" style=\"--sep:#A9CDEE\">Refrigerador<span class=\"n\">7</span></button><button class=\"ds-pestana\" style=\"--sep:#CEC8EC\">Congelador<span class=\"n\">2</span></button><button class=\"ds-pestana\" style=\"--sep:#AFD9BB\">Despensa<span class=\"n\">3</span></button></div><div class=\"ds-ficha-base\"></div>",
+      "css": ".ds-pestanas { display:flex; align-items:flex-end; gap:4px; padding-left:10px; margin-bottom:-1px; position:relative; z-index:1; } .ds-pestana { --sep:#F2C14E; display:inline-flex; align-items:baseline; gap:6px; min-height:42px; padding:9px 18px 8px; border:0; border-radius:12px 12px 0 0; background:var(--sep); color:#1F2A2E; font:700 1rem \"Barlow Semi Condensed\",\"Bahnschrift\",sans-serif; letter-spacing:-.01em; cursor:pointer; transform:translateY(5px); transition:transform .28s cubic-bezier(.16,1,.3,1), padding .28s cubic-bezier(.16,1,.3,1); } .ds-pestana:hover { transform:translateY(2px); } .ds-pestana[aria-pressed=\"true\"] { background:#FFFDF8; padding-top:12px; padding-bottom:10px; transform:none; } .ds-pestana:focus-visible { outline:2px solid #B83A22; outline-offset:-3px; } .ds-pestana .n { min-width:1.6em; padding:0 6px; border-radius:99px; background:color-mix(in srgb,#1F2A2E 9%,transparent); font:600 .8rem \"Segoe UI\",system-ui,sans-serif; text-align:center; font-variant-numeric:tabular-nums; } .ds-pestana[aria-pressed=\"true\"] .n { background:var(--sep); } .ds-ficha-base { height:40px; background:#FFFDF8; border-radius:0 16px 16px 16px; box-shadow:0 1px 0 rgb(120 90 50 / .10), 0 12px 28px -18px rgb(90 55 25 / .45); }"
+    },
+    {
+      "name": "Sellos de fecha",
+      "kind": "custom",
+      "refersTo": "sello-urgente",
+      "description": "Estado por forma, color y tamaño: urgente, pronto, fresco, vencido.",
+      "html": "<div class=\"ds-sellos\"><span class=\"ds-sello urgente\"><b>Hoy</b></span><span class=\"ds-sello pronto\"><b>2</b><small>días</small></span><span class=\"ds-sello fresco\"><b>9</b><small>días</small></span><span class=\"ds-sello vencido\"><b>Venció</b><small>ayer</small></span></div>",
+      "css": ".ds-sellos { display:flex; gap:20px; align-items:center; } .ds-sello { display:inline-grid; justify-items:center; min-width:72px; font-family:\"Barlow Semi Condensed\",\"Bahnschrift\",sans-serif; line-height:.95; font-variant-numeric:tabular-nums; } .ds-sello b { font-size:1.75rem; font-weight:700; } .ds-sello small { font-size:.78rem; font-weight:700; color:#605A50; } .ds-sello.fresco b { color:#2F7A4C; } .ds-sello.pronto { padding:5px 10px 6px; border:2px solid #D69A1B; border-radius:10px; transform:rotate(-1.5deg); } .ds-sello.pronto b, .ds-sello.pronto small { color:#8F5F00; } .ds-sello.pronto b { font-size:1.95rem; } .ds-sello.urgente { padding:7px 11px 8px; border-radius:10px; background:#B83A22; transform:rotate(-2deg); } .ds-sello.urgente b { color:#fff; font-size:1.45rem; } .ds-sello.vencido b { color:#7A746B; font-size:1.5rem; text-decoration:line-through; text-decoration-thickness:2px; }"
+    },
+    {
+      "name": "Ficha de alimentos",
+      "kind": "card",
+      "refersTo": "ficha",
+      "description": "Cartulina con un filete rojo, renglones y el canto de la ficha siguiente.",
+      "html": "<div class=\"ds-ficha\"><ul><li><button class=\"ds-renglon\"><span class=\"ds-num\">2</span><span><b>Espinacas</b><br><small>1 bolsa, refrigerador</small></span></button></li><li><button class=\"ds-renglon\"><span class=\"ds-num\">9</span><span><b>Zanahorias</b><br><small>6 pzas, refrigerador</small></span></button></li></ul></div>",
+      "css": ".ds-ficha { position:relative; margin-bottom:10px; background:#FFFDF8 linear-gradient(#B83A22,#B83A22) 0 10px / 100% 2px no-repeat; border-radius:16px; box-shadow:0 1px 0 rgb(120 90 50 / .10), 0 12px 28px -18px rgb(90 55 25 / .45); color:#1F2A2E; } .ds-ficha ul { list-style:none; margin:0; padding:14px 0 4px; } .ds-ficha li + li .ds-renglon { border-top:1px solid #E6DDCC; } .ds-renglon { display:grid; grid-template-columns:104px 1fr; align-items:center; gap:14px; width:100%; min-height:72px; padding:12px 22px; border:0; background:none; text-align:left; font:1rem \"Segoe UI\",system-ui,sans-serif; color:inherit; cursor:pointer; transition:background-color .2s cubic-bezier(.16,1,.3,1); } .ds-renglon:hover { background:color-mix(in srgb,#F2C14E 14%,#FFFDF8); } .ds-renglon:focus-visible { outline:2px solid #B83A22; outline-offset:-3px; } .ds-renglon b { font-weight:650; } .ds-renglon small { color:#605A50; font-size:.875rem; } .ds-num { font:700 1.75rem \"Barlow Semi Condensed\",sans-serif; color:#2F7A4C; text-align:center; }"
+    },
+    {
+      "name": "Tapa (navegación lateral)",
+      "kind": "nav",
+      "refersTo": "nav-lateral",
+      "description": "Barra jitomate de 248px; el destino activo es una ficha de cartulina.",
+      "html": "<nav class=\"ds-tapa\"><a href=\"#\" aria-current=\"page\">Inicio</a><a href=\"#\">Mi nevera</a><a href=\"#\">Recetas</a><a href=\"#\">Ajustes</a></nav>",
+      "css": ".ds-tapa { display:flex; flex-direction:column; gap:4px; width:248px; padding:28px 16px; background:#B83A22; } .ds-tapa a { padding:10px 14px; border-radius:10px; color:#FFE2D6; font:500 .98rem \"Segoe UI\",system-ui,sans-serif; text-decoration:none; transition:background-color .2s cubic-bezier(.16,1,.3,1), color .2s cubic-bezier(.16,1,.3,1); } .ds-tapa a:hover { color:#FFF4EE; background:rgb(255 255 255 / .1); } .ds-tapa a[aria-current=\"page\"] { background:#FFFDF8; color:#1F2A2E; font-weight:700; } .ds-tapa a:focus-visible { outline:2px solid #F2C14E; outline-offset:-4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El fichero de cocina",
+    "overview": "La nevera se lee como la caja de fichas de recetas de una cocina: la tapa esmaltada color jitomate es la barra lateral, el fondo es el cartón tibio de la caja, cada zona (refrigerador, congelador, despensa) es un separador de color pastel y cada alimento es una ficha de cartulina con su fecha sellada. El sistema es de uso diario y denso en información, pero cálido y físico: todo lo que se ve es papel, tinta y sellos, nunca paneles grises de inventario.\n\nEl estado de un alimento se codifica siempre por tres canales a la vez: color, forma y tamaño. Urgente es un sello lleno, rojo y el más grande; pronto es un sello con contorno mostaza, algo menor e inclinado; fresco es el número limpio en verde, sin caja; vencido es el número tachado en gris. Así la urgencia se distingue sin depender del color y se jerarquiza por escala fija.\n\nEl movimiento es mínimo y táctil: las pestañas separadoras se asoman y la activa se levanta para fundirse con su ficha; la hoja de diálogo entra con un leve giro de papel. Todo se apaga con reducción de movimiento.",
+    "keyCharacteristics": [
+      "Tapa jitomate (barra lateral de 248px en escritorio, barra inferior en móvil) como único plano de color saturado grande.",
+      "Fichas de cartulina con un único filete rojo de 2px cerca del borde superior y el canto de la ficha siguiente asomando debajo.",
+      "Separadores de zona en pastel con esquinas superiores redondeadas; el elegido toma el color de la ficha.",
+      "Sellos de fecha en Barlow Semi Condensed con cifras tabulares; el estado se lee por forma, color y tamaño.",
+      "Mostaza reservada para \"Agregar\", selección de texto y realces cálidos de hover.",
+      "Respeta el modo oscuro del sistema: la caja se vuelve madera oscura y la tapa conserva su jitomate."
+    ],
+    "rules": [
+      {
+        "name": "The Un Solo Rojo Rule",
+        "body": "Hay un rojo en todo el sistema (#B83A22) y significa a la vez \"la caja\" y \"actúa o usa ya\". No se introducen otros rojos ni naranjas; para texto rojo sobre oscuro se usa únicamente #FF9A82.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pastel Es Lugar Rule",
+        "body": "Los tres pasteles de zona nombran un lugar de la nevera y nada más. Nunca se usan para estado, acción ni decoración.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tinta Fija Sobre Mostaza Rule",
+        "body": "Sobre mostaza el texto y los trazos son siempre tinta #1F2A2E, también en modo oscuro.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cifra Condensada Rule",
+        "body": "Todo número que el usuario compara (días, conteos, minutos, cantidades) va con cifras tabulares; si es protagonista, en Barlow Semi Condensed 700.",
+        "section": "typography"
+      },
+      {
+        "name": "The Dos Pesos Rule",
+        "body": "Barlow Semi Condensed sólo se sirve en 400 y 700. Los rótulos se escriben en 700; no se piden pesos intermedios a la condensada.",
+        "section": "typography"
+      },
+      {
+        "name": "The Papel Apilado Rule",
+        "body": "Una superficie de contenido es cartulina con la sombra de ficha; si es una lista, lleva además el canto de la ficha siguiente. No hay otras elevaciones en reposo ni sombras en hover.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do usar el jitomate #B83A22 para la tapa, la acción primaria y lo urgente, y #FF9A82 para todo texto rojo en modo oscuro.",
+      "Do codificar el estado de un alimento por forma, color y tamaño a la vez con el sello: lleno y 2.2rem para urgente, contorno y 1.95rem para pronto, limpio para fresco, tachado para vencido.",
+      "Do presentar toda lista como ficha de cartulina con radio de 16px, sombra de ficha, filete rojo de 2px a 10px del borde superior y renglones separados por filetes de 1px.",
+      "Do filtrar con pestañas separadoras pastel que se levantan y se funden con la ficha al elegirse.",
+      "Do escribir títulos, sellos, conteos y tiempos en Barlow Semi Condensed 700 con cifras tabulares, y todo lo demás en Segoe.",
+      "Do mantener tinta #1F2A2E sobre mostaza en ambos modos."
+    ],
+    "donts": [
+      "Don't volver a la app de inventario gris con un acento azul y tarjetas de sombra genérica; el azul cielo existe sólo como separador del refrigerador.",
+      "Don't poner más de un filete rojo por ficha ni usar bordes de color en las fichas.",
+      "Don't usar los pasteles de zona para estado o acción, ni la mostaza para estados de error.",
+      "Don't distinguir urgente de pronto sólo por color.",
+      "Don't añadir sombras de hover ni elevaciones fuera del vocabulario de papel apilado.",
+      "Don't pedir a Barlow Semi Condensed pesos distintos de 400 y 700."
+    ]
+  }
+}

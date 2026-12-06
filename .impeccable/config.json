@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-04T08:49:57.077Z",
+        "reason": "finish reviewer: direction contract OWN-WORLD names cardboard ground #EFE9DD (recipe-box world)"
+      }
+    ]
+  }
+}

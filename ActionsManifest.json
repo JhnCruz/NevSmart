@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "actions": [
+    {
+      "id": "NevSmart.AgregarAlimento",
+      "description": "Agregar a mi nevera con NevSmart",
+      "kind": "Search",
+      "inputs": [
+        {
+          "name": "Alimento",
+          "kind": "Text"
+        }
+      ],
+      "outputs": [],
+      "invocation": {
+        "type": "Uri",
+        "uri": "web+nevsmart://agregar"
+      },
+      "inputCombinations": [
+        {
+          "inputs": [
+            "Alimento"
+          ],
+          "description": "Registra el texto seleccionado como alimento en NevSmart."
+        }
+      ]
+    }
+  ]
+}

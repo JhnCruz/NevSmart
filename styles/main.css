@@ -1,0 +1,652 @@
+/* =========================================================
+   NevSmart — estilos · "Fichero de cocina"
+   La nevera como la caja de fichas de recetas: la tapa esmaltada
+   color jitomate es la barra lateral, cada zona es un separador de
+   color y cada alimento una ficha con su fecha sellada.
+   El estado se lee por color, forma y tamaño a la vez:
+   urgente = sello lleno y grande · pronto = sello con contorno ·
+   fresco = número limpio · vencido = tachado.
+   ========================================================= */
+
+
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/barlow-semi-condensed-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/barlow-semi-condensed-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/barlow-semi-condensed-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/barlow-semi-condensed-700-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* La caja y las fichas */
+  --caja: #EFE9DD;          /* fondo: el cartón de la caja */
+  --ficha: #FFFDF8;         /* cartulina de cada ficha */
+  --filete: #E6DDCC;        /* renglones entre fichas */
+  --tinta: #1F2A2E;
+  --tinta-2: #605A50;
+
+  /* La tapa esmaltada y las acciones */
+  --tapa: #B83A22;
+  --tapa-texto: #FFF4EE;
+  --tapa-tenue: #FFE2D6;
+  --accion: #B83A22;
+  --accion-2: #962C17;
+  --accion-texto: #FFFFFF;
+  --enlace: #A8341D;
+  --mostaza: #F2C14E;
+  --mostaza-2: #E3AD2F;
+  --mostaza-suave: #FCEFC9;
+
+  /* Separadores por zona */
+  --sep-refrigerador: #A9CDEE;
+  --sep-congelador: #CEC8EC;
+  --sep-despensa: #AFD9BB;
+  --sep-todas: #F2C14E;
+
+  /* Semáforo */
+  --fresco: #2F7A4C;
+  --pronto: #8F5F00;
+  --pronto-borde: #D69A1B;
+  --urgente: #B83A22;
+  --urgente-texto: #FFFFFF;
+  --vencido: #7A746B;
+
+  --sombra-ficha: 0 1px 0 rgb(120 90 50 / .10), 0 12px 28px -18px rgb(90 55 25 / .45);
+
+  --letra: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --rotulo: "Barlow Semi Condensed", "Bahnschrift", "Segoe UI", system-ui, sans-serif;
+
+  --nav-alto: 66px;
+  --lateral: 248px;
+  --ancho: 1180px;
+  --radio: 16px;
+  --salida: cubic-bezier(.16, 1, .3, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --caja: #171412;
+    --ficha: #23201C;
+    --filete: #39322B;
+    --tinta: #F2EBE1;
+    --tinta-2: #B9AFA1;
+
+    --tapa: #B83A22;
+    --tapa-texto: #FFF1EA;
+    --tapa-tenue: #F4C9B9;
+    --accion: #B83A22;
+    --accion-2: #CC4429;
+    --accion-texto: #FFFFFF;
+    --enlace: #FF9A82;
+    --mostaza: #E9B949;
+    --mostaza-2: #F5C95C;
+    --mostaza-suave: #3A2F16;
+
+    --sep-refrigerador: #34506A;
+    --sep-congelador: #46405F;
+    --sep-despensa: #355744;
+    --sep-todas: #6E5418;
+
+    --fresco: #7FCB98;
+    --pronto: #F0C05A;
+    --pronto-borde: #C99631;
+    --urgente: #B83A22;
+    --urgente-texto: #FFFFFF;
+    --vencido: #958C80;
+    --urgente-legible: #FF9A82;
+
+    --sombra-ficha: 0 1px 0 rgb(0 0 0 / .4), 0 14px 30px -18px rgb(0 0 0 / .8);
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scrollbar-color: color-mix(in srgb, var(--tinta-2) 45%, transparent) transparent; }
+body {
+  margin: 0;
+  font-family: var(--letra);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--tinta);
+  background: var(--caja);
+  caret-color: var(--accion);
+  accent-color: var(--accion);
+}
+::selection { background: var(--mostaza); color: #1F2A2E; }
+img, svg { display: block; }
+a { color: var(--enlace); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+p { margin: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accion); outline-offset: 2px; border-radius: 4px; }
+.oculto { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* Escala tipográfica (≈1.25): rótulos en Barlow Semi Condensed (linaje DIN), cuerpo en Segoe */
+h1, h2, h3 { margin: 0; font-family: var(--rotulo); font-weight: 700; line-height: 1.05; letter-spacing: -.01em; text-wrap: balance; }
+h1 { font-size: 2.2rem; }
+h2 { font-size: 1.35rem; letter-spacing: -.01em; }
+h3 { font-size: 1.1rem; letter-spacing: -.005em; }
+.secundario { color: var(--tinta-2); }
+.pequeno { font-size: .875rem; }
+
+/* ---------- Estructura ---------- */
+.app {
+  min-height: 100dvh;
+  padding-bottom: calc(var(--nav-alto) + env(safe-area-inset-bottom));
+}
+.barra-titulo { display: flex; align-items: center; padding: 16px 20px 0; }
+.marca {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--tinta); text-decoration: none;
+  font-family: var(--rotulo); font-weight: 700; font-size: 1.5rem; letter-spacing: -.01em;
+}
+.marca img { width: 30px; height: 30px; border-radius: 8px; }
+
+main { width: 100%; max-width: var(--ancho); margin: 0 auto; padding: 20px 20px 56px; outline: none; }
+.vista { display: grid; gap: 36px; }
+.cargando { padding: 48px 0; color: var(--tinta-2); }
+
+/* ---------- Navegación: la tapa de la caja ---------- */
+.navegacion {
+  position: fixed; inset: auto 0 0 0; z-index: 20;
+  display: grid; grid-template-columns: repeat(5, 1fr);
+  height: calc(var(--nav-alto) + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--tapa);
+}
+.navegacion a {
+  display: grid; place-items: center; align-content: center; gap: 3px;
+  color: var(--tapa-tenue); text-decoration: none;
+  font-size: .74rem; font-weight: 500;
+}
+.navegacion a:focus-visible { outline-color: var(--mostaza); outline-offset: -4px; }
+.navegacion .ico { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.navegacion a[aria-current="page"] { color: var(--tapa-texto); font-weight: 700; }
+.navegacion a[aria-current="page"] .ico { stroke-width: 2.3; }
+.nav-agregar .ico { width: 42px; height: 32px; padding: 6px 12px; border-radius: 10px; background: var(--mostaza); stroke: #1F2A2E; stroke-width: 2.6; }
+.navegacion .nav-agregar[aria-current="page"] .ico { stroke: #1F2A2E; }
+
+@media (min-width: 900px) {
+  body { background: linear-gradient(90deg, var(--tapa) 0 var(--lateral), var(--caja) var(--lateral)); }
+  .app { display: grid; grid-template-columns: var(--lateral) 1fr; grid-template-rows: auto 1fr; padding-bottom: 0; }
+  .barra-titulo { grid-column: 1; padding: 30px 24px 0; background: var(--tapa); }
+  .marca { color: var(--tapa-texto); }
+  .marca:focus-visible { outline-color: var(--mostaza); }
+  .marca img { box-shadow: 0 0 0 2px var(--tapa-texto); }
+  .navegacion {
+    grid-column: 1; grid-row: 2;
+    position: sticky; top: 0; align-self: start;
+    display: flex; flex-direction: column; gap: 4px;
+    height: auto; padding: 28px 16px; background: var(--tapa);
+  }
+  .navegacion a {
+    display: flex; justify-content: flex-start; gap: 12px;
+    padding: 10px 14px; border-radius: 10px; font-size: .98rem;
+    transition: background-color .2s var(--salida), color .2s var(--salida);
+  }
+  .navegacion a:hover { color: var(--tapa-texto); background: rgb(255 255 255 / .1); }
+  .navegacion a[aria-current="page"] { background: var(--ficha); color: var(--tinta); }
+  .navegacion a[aria-current="page"] .ico { stroke: var(--accion); }
+  .navegacion .nav-agregar {
+    order: 9; margin-top: 20px; justify-content: center;
+    background: var(--mostaza); color: #1F2A2E; font-weight: 700;
+  }
+  .navegacion .nav-agregar:hover, .navegacion .nav-agregar[aria-current="page"] { background: var(--mostaza-2); color: #1F2A2E; }
+  .navegacion .nav-agregar .ico, .navegacion .nav-agregar[aria-current="page"] .ico { width: 20px; height: 20px; padding: 0; background: none; stroke: #1F2A2E; }
+  main { grid-column: 2; grid-row: 1 / span 2; margin: 0; padding: 40px 56px 72px; }
+}
+
+/* ---------- Botones y campos ---------- */
+.boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; padding: 0 18px;
+  border: 1.5px solid var(--accion); border-radius: 10px;
+  background: var(--accion); color: var(--accion-texto);
+  font-weight: 650; text-decoration: none; cursor: pointer;
+  transition: background-color .2s var(--salida), border-color .2s var(--salida), transform .2s var(--salida);
+}
+.boton:hover { background: var(--accion-2); border-color: var(--accion-2); }
+.boton:active { transform: translateY(1px); }
+.boton:disabled { opacity: .5; cursor: not-allowed; }
+.boton.contorno { background: var(--ficha); color: var(--tinta); border-color: color-mix(in srgb, var(--tinta-2) 45%, transparent); }
+.boton.contorno:hover { border-color: var(--tinta); }
+.boton.peligro { background: var(--ficha); color: var(--urgente-legible, var(--urgente)); border-color: var(--urgente); }
+.boton.peligro:hover { background: color-mix(in srgb, var(--urgente) 10%, var(--ficha)); }
+.boton.enlace { min-height: auto; padding: 0; border: 0; background: none; color: var(--enlace); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+.boton.ancho { width: 100%; }
+
+/* ---------- Separadores (el gesto firma) ----------
+   Las pestañas de filtro son los separadores de la caja: cada uno con
+   su color; el elegido se levanta y se vuelve parte de la ficha. */
+.pestanas {
+  display: flex; align-items: flex-end; gap: 4px;
+  padding: 0 0 0 10px; overflow-x: auto; scrollbar-width: none;
+  margin-bottom: -1px; position: relative; z-index: 1;
+}
+.pestana {
+  --sep: var(--sep-todas);
+  flex: none; display: inline-flex; align-items: baseline; gap: 6px;
+  min-height: 42px; padding: 9px 18px 8px;
+  border: 0; border-radius: 12px 12px 0 0;
+  background: var(--sep); color: var(--tinta);
+  font-family: var(--rotulo); font-weight: 700; font-size: 1rem; letter-spacing: -.01em;
+  cursor: pointer;
+  transform: translateY(5px);
+  transition: transform .28s var(--salida), background-color .28s var(--salida), padding .28s var(--salida);
+}
+.pestana:hover { transform: translateY(2px); }
+.pestana[data-zona="refrigerador"] { --sep: var(--sep-refrigerador); }
+.pestana[data-zona="congelador"] { --sep: var(--sep-congelador); }
+.pestana[data-zona="despensa"] { --sep: var(--sep-despensa); }
+.pestana[data-filtro="lista"] { --sep: var(--sep-despensa); }
+.pestana[data-filtro="casi"] { --sep: var(--sep-refrigerador); }
+.pestana[aria-pressed="true"] {
+  background: var(--ficha); font-weight: 700;
+  padding-top: 12px; padding-bottom: 10px;
+  transform: none;
+}
+.pestana[aria-pressed="true"] .n { background: var(--sep); }
+.pestana:focus-visible { outline-offset: -3px; }
+.pestana .n {
+  min-width: 1.6em; padding: 0 6px; border-radius: 99px;
+  background: color-mix(in srgb, var(--tinta) 9%, transparent);
+  font-family: var(--letra); font-size: .8rem; font-weight: 600; text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- El sello de fecha ---------- */
+.sello {
+  display: inline-grid; justify-items: center; align-content: center;
+  justify-self: start; min-width: 72px;
+  font-family: var(--rotulo); line-height: .95;
+  font-variant-numeric: tabular-nums;
+}
+.sello b { font-size: 1.75rem; font-weight: 700; letter-spacing: -.01em; }
+.sello small { font-size: .78rem; font-weight: 700; color: var(--tinta-2); letter-spacing: 0; }
+.sello.fresco b { color: var(--fresco); }
+.sello.pronto {
+  padding: 5px 10px 6px; border: 2px solid var(--pronto-borde); border-radius: 10px;
+  transform: rotate(-1.5deg);
+}
+.sello.pronto b { color: var(--pronto); font-size: 1.95rem; }
+.sello.pronto small { color: var(--pronto); }
+.sello.urgente {
+  padding: 7px 11px 8px; border-radius: 10px;
+  background: var(--urgente); transform: rotate(-2deg);
+}
+.sello.urgente b { color: var(--urgente-texto); font-size: 2.2rem; }
+.sello.urgente small { color: var(--urgente-texto); opacity: .85; }
+.sello.vencido b { color: var(--vencido); text-decoration: line-through; text-decoration-thickness: 2px; }
+.sello.palabra b { font-size: 1.5rem; }
+.sello.urgente.palabra b { font-size: 1.45rem; }
+
+.texto-nivel { font-weight: 600; }
+.texto-nivel.fresco { color: var(--fresco); }
+.texto-nivel.pronto { color: var(--pronto); }
+.texto-nivel.urgente { color: var(--urgente-legible, var(--urgente)); }
+.texto-nivel.vencido { color: var(--vencido); }
+
+/* ---------- Las fichas (listas en tarjeta) ---------- */
+.fichas, .lista-recetas, .ingredientes, .tarjeta-vacia {
+  background: var(--ficha); border-radius: var(--radio); box-shadow: var(--sombra-ficha);
+}
+/* El único filete rojo de la ficha: una raya de lado a lado, cerca del borde superior */
+.fichas, .lista-recetas, .tarjeta-vacia {
+  background-image: linear-gradient(var(--accion), var(--accion));
+  background-size: 100% 2px; background-position: 0 10px; background-repeat: no-repeat;
+}
+.pestanas + .fichas, .pestanas + * > .fichas, .pestanas + .lista-recetas,
+.pestanas + * > .vacio, .pestanas + * > .secundario, .pestanas + .secundario, .pestanas + .vacio,
+.titulo-ficha + .fichas, .titulo-ficha + .lista-recetas, .titulo-ficha + .secundario {
+  border-top-left-radius: 0;
+}
+.pestanas + * > .vacio, .pestanas + * > .secundario, .pestanas + .secundario, .pestanas + .vacio, .titulo-ficha + .secundario {
+  max-width: none; padding: 22px 24px; background: var(--ficha); border-radius: 0 var(--radio) var(--radio) var(--radio); box-shadow: var(--sombra-ficha);
+}
+
+.renglones { list-style: none; margin: 0; padding: 14px 0 4px; }
+.renglones li + li .renglon { border-top: 1px solid var(--filete); }
+.renglon {
+  display: grid; grid-template-columns: 104px 1fr; align-items: center; gap: 14px;
+  width: 100%; min-height: 72px; padding: 12px 22px; text-align: left; cursor: pointer;
+  border: 0; background: none;
+  transition: background-color .2s var(--salida);
+}
+
+.renglones li:last-child .renglon { border-radius: 0 0 var(--radio) var(--radio); }
+.renglon:hover { background: color-mix(in srgb, var(--mostaza) 14%, var(--ficha)); }
+.renglon:focus-visible { outline-offset: -3px; }
+.renglon .nombre { font-weight: 650; font-size: 1.04rem; }
+.renglon .detalle { font-size: .875rem; color: var(--tinta-2); }
+.renglon .col { display: none; }
+.renglon .col.lugar { justify-self: start; }
+
+.etiqueta-zona {
+  display: inline-block; padding: 3px 10px; border-radius: 99px;
+  font-size: .82rem; font-weight: 600; color: var(--tinta);
+  background: color-mix(in srgb, var(--z, var(--sep-todas)) 70%, var(--ficha));
+}
+.etiqueta-zona.refrigerador { --z: var(--sep-refrigerador); }
+.etiqueta-zona.congelador { --z: var(--sep-congelador); }
+.etiqueta-zona.despensa { --z: var(--sep-despensa); }
+
+.encabezado-columnas { display: none; }
+
+@media (min-width: 760px) {
+  .tabla .renglon, .tabla .encabezado-columnas { grid-template-columns: 104px 1.6fr .8fr 1fr 1fr; }
+  .tabla .renglon .detalle { display: none; }
+  .tabla .renglon .col { display: block; font-size: .94rem; font-variant-numeric: tabular-nums; }
+  .tabla .encabezado-columnas {
+    display: grid; gap: 14px; padding: 14px 22px 10px;
+    border-bottom: 2px solid var(--accion);
+    font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tinta-2);
+  }
+  .tabla .renglones li:first-child .renglon { border-radius: 0; }
+  .tabla .renglones { padding-top: 4px; }
+  .fichas.tabla { padding-top: 14px; }
+}
+
+.vacio { display: grid; gap: 14px; justify-items: start; max-width: 52ch; padding: 8px 0; }
+.vacio .acciones { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.buscador {
+  display: flex; align-items: center; gap: 10px;
+  min-height: 48px; padding: 0 14px; max-width: 520px;
+  background: var(--ficha); border: 1.5px solid var(--filete); border-radius: 12px;
+  transition: border-color .2s var(--salida);
+}
+.buscador:focus-within { border-color: var(--accion); }
+.buscador svg { width: 18px; height: 18px; fill: none; stroke: var(--tinta-2); stroke-width: 2; stroke-linecap: round; }
+.buscador input { flex: 1; min-height: 44px; border: 0; background: none; outline: none; }
+.buscador input::placeholder { color: var(--tinta-2); }
+
+/* ---------- Encabezados de página ---------- */
+.portada { display: grid; gap: 8px; max-width: 44rem; }
+.portada .fecha { color: var(--tinta-2); font-weight: 500; }
+.portada .fecha::first-letter { text-transform: uppercase; }
+.portada h1 { font-size: clamp(2.5rem, 4.8vw, 3.6rem); line-height: 1; letter-spacing: -.015em; }
+.vista > h1, .portada > h1:only-child { font-size: clamp(2.3rem, 3.8vw, 3rem); letter-spacing: -.015em; }
+
+.seccion { display: grid; gap: 16px; align-content: start; }
+.seccion-cabecera { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+.seccion-cabecera a { font-size: .92rem; font-weight: 600; }
+
+/* Título de sección como separador pegado a su ficha (Inicio) */
+.seccion.con-ficha { gap: 0; }
+.seccion.con-ficha .seccion-cabecera { align-items: flex-end; }
+.titulo-ficha { margin-bottom: -1px; }
+.titulo-ficha h2 {
+  display: inline-block; padding: 12px 20px 8px;
+  border-radius: 12px 12px 0 0; background: var(--ficha);
+  font-size: 1.15rem;
+}
+.titulo-ficha a { padding-bottom: 8px; }
+
+/* Inicio en dos columnas en escritorio */
+.inicio-cuerpo { display: grid; gap: 36px; align-items: start; }
+@media (min-width: 1100px) {
+  .inicio-cuerpo { grid-template-columns: minmax(0, 1.35fr) minmax(300px, 1fr); gap: 40px; }
+}
+.lateral { display: grid; gap: 32px; }
+
+.franja {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  padding: 16px 20px; border-radius: 14px;
+  background: var(--mostaza-suave); border: 1.5px solid color-mix(in srgb, var(--mostaza) 70%, transparent);
+}
+.cuentas { color: var(--tinta-2); font-size: .94rem; max-width: 60ch; }
+.cuentas strong { color: var(--tinta); font-family: var(--rotulo); font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+
+/* ---------- Formulario ---------- */
+.formulario {
+  display: grid; gap: 22px; max-width: 680px;
+  padding: 28px; background: var(--ficha); border-radius: var(--radio); box-shadow: var(--sombra-ficha);
+}
+.campo { display: grid; gap: 7px; }
+.campo > label, .campo > .rotulo { font-weight: 650; font-size: .94rem; }
+.campo .ayuda { font-size: .84rem; color: var(--tinta-2); }
+.entrada {
+  width: 100%; min-height: 46px; padding: 0 12px;
+  background: var(--ficha); border: 1.5px solid var(--filete); border-radius: 10px;
+  transition: border-color .2s var(--salida);
+}
+.entrada:hover { border-color: color-mix(in srgb, var(--tinta-2) 50%, transparent); }
+textarea.entrada { min-height: 80px; padding: 10px 12px; resize: vertical; }
+.entrada:focus { outline: 0; border-color: var(--accion); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accion) 22%, transparent); }
+.entrada[readonly] { background: var(--caja); }
+.entrada::placeholder { color: var(--tinta-2); }
+.fila { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 440px) { .fila.responsiva { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .formulario { padding: 20px 16px; } }
+
+.segmentado {
+  display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px;
+  border-radius: 12px; background: var(--caja);
+  width: fit-content; max-width: 100%;
+}
+.segmentado label { position: relative; }
+.segmentado input { position: absolute; opacity: 0; pointer-events: none; }
+.segmentado span {
+  display: inline-flex; align-items: center; min-height: 38px; padding: 0 14px; border-radius: 9px;
+  font-size: .92rem; color: var(--tinta-2); cursor: pointer;
+  transition: background-color .2s var(--salida), color .2s var(--salida);
+}
+.segmentado span:hover { color: var(--tinta); }
+.segmentado input:checked + span { background: var(--accion); color: var(--accion-texto); font-weight: 650; }
+.segmentado input:focus-visible + span { outline: 2px solid var(--accion); outline-offset: 2px; }
+
+.sugerencias { display: flex; flex-wrap: wrap; gap: 6px; }
+.sugerencias:empty { display: none; }
+.sugerencia {
+  padding: 6px 12px; border: 1.5px solid var(--filete); border-radius: 99px;
+  background: var(--ficha); cursor: pointer; font-size: .92rem;
+  transition: border-color .2s var(--salida), background-color .2s var(--salida);
+}
+.sugerencia:hover { border-color: var(--mostaza-2); background: var(--mostaza-suave); }
+
+.estimacion {
+  display: grid; gap: 6px; padding: 16px 18px; border-radius: 12px;
+  background: var(--mostaza-suave); border: 1.5px solid color-mix(in srgb, var(--mostaza) 70%, transparent);
+}
+.estimacion ul { margin: 0; padding-left: 18px; color: var(--tinta-2); font-size: .875rem; }
+.estimacion.alerta { background: color-mix(in srgb, var(--urgente) 9%, var(--ficha)); border-color: color-mix(in srgb, var(--urgente) 45%, transparent); }
+.estimacion .boton { justify-self: start; }
+.errores {
+  margin: 0; padding: 12px 16px 12px 34px; border-radius: 12px;
+  background: color-mix(in srgb, var(--urgente) 9%, var(--ficha)); border: 1.5px solid color-mix(in srgb, var(--urgente) 45%, transparent);
+  color: var(--urgente-legible, var(--urgente)); font-weight: 600; font-size: .92rem;
+}
+.errores:empty { display: none; }
+.acciones-form { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* ---------- Recetas ---------- */
+.lista-recetas { list-style: none; margin: 0; padding: 14px 0 4px; }
+.lista-recetas li + li a { border-top: 1px solid var(--filete); }
+.lista-recetas a {
+  display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; align-items: baseline;
+  padding: 16px 22px; color: inherit; text-decoration: none;
+  transition: background-color .2s var(--salida);
+}
+
+.lista-recetas li:last-child a { border-radius: 0 0 var(--radio) var(--radio); }
+.lista-recetas a:hover { background: color-mix(in srgb, var(--mostaza) 14%, var(--ficha)); }
+.lista-recetas a:focus-visible { outline-offset: -3px; }
+.lista-recetas .tiempo {
+  font-family: var(--rotulo); font-weight: 700; font-size: .95rem; color: var(--tinta-2);
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.lista-recetas p { grid-column: 1 / -1; font-size: .9rem; color: var(--tinta-2); }
+.lista-recetas .usa { color: var(--urgente-legible, var(--urgente)); font-weight: 600; }
+.lista-recetas .completa { color: var(--fresco); font-weight: 650; }
+@media (min-width: 900px) {
+  .vista > .seccion > .lista-recetas { display: grid; grid-template-columns: 1fr 1fr; }
+  .vista > .seccion > .lista-recetas li:nth-child(2) a { border-top: 0; }
+  .vista > .seccion > .lista-recetas li:nth-child(even) a { border-left: 1px solid var(--filete); }
+  .vista > .seccion > .lista-recetas li a { border-radius: 0; }
+}
+
+.receta-detalle { display: grid; gap: 28px; }
+.receta-detalle .portada { max-width: none; padding-bottom: 18px; border-bottom: 3px solid var(--accion); }
+.receta-detalle .meta { color: var(--tinta-2); }
+.receta-columnas { display: grid; gap: 36px; }
+@media (min-width: 860px) { .receta-columnas { grid-template-columns: 1fr 1.3fr; align-items: start; } }
+.ingredientes { list-style: none; margin: 0; padding: 6px 20px; }
+.ingredientes li { display: grid; grid-template-columns: 20px 1fr auto; gap: 12px; align-items: baseline; padding: 11px 0; }
+.ingredientes li + li { border-top: 1px solid var(--filete); }
+.ingredientes .caja { width: 16px; height: 16px; border: 2px solid var(--tinta-2); border-radius: 5px; transform: translateY(3px); }
+.ingredientes .tiene .caja { background: var(--fresco); border-color: var(--fresco); }
+.ingredientes .no-tiene { color: var(--tinta-2); }
+.ingredientes .cant { font-size: .875rem; color: var(--tinta-2); text-align: right; font-variant-numeric: tabular-nums; }
+.ingredientes .aviso-nivel { display: block; font-size: .82rem; }
+.pasos { list-style: none; margin: 0; padding: 0; counter-reset: paso; display: grid; gap: 20px; }
+.pasos li { counter-increment: paso; display: grid; grid-template-columns: 40px 1fr; gap: 14px; line-height: 1.65; max-width: 68ch; }
+.pasos li::before {
+  content: counter(paso);
+  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  background: var(--accion); color: var(--accion-texto);
+  font-family: var(--rotulo); font-weight: 700; font-size: 1.05rem; line-height: 1;
+}
+.volver { font-size: .92rem; font-weight: 600; justify-self: start; }
+
+/* ---------- Ajustes ---------- */
+.ajustes { display: grid; gap: 18px; max-width: 680px; }
+.ajustes > h1 { margin-bottom: 10px; }
+.bloque {
+  display: grid; gap: 12px; padding: 22px 24px;
+  background: var(--ficha); border-radius: var(--radio); box-shadow: var(--sombra-ficha);
+}
+.bloque .botones { display: flex; flex-wrap: wrap; gap: 10px; }
+.estado-aviso.activo { color: var(--fresco); font-weight: 650; }
+
+/* ---------- Hoja de diálogo ---------- */
+.hoja {
+  width: min(480px, 100vw); max-height: 88dvh; margin: auto auto 0; padding: 0;
+  border: 0; border-radius: 18px 18px 0 0;
+  background: var(--ficha); color: var(--tinta);
+  box-shadow: 0 24px 60px -20px rgb(40 20 10 / .5);
+}
+@media (min-width: 600px) { .hoja { margin: auto; border-radius: 18px; } }
+.hoja::backdrop { background: rgb(40 22 14 / .45); }
+.hoja[open] { animation: abrir .32s var(--salida); }
+@keyframes abrir { from { transform: translateY(18px) rotate(-.6deg); opacity: 0; } }
+.hoja form { display: grid; gap: 18px; padding: 24px; }
+.hoja .cabecera { display: grid; gap: 4px; padding-bottom: 14px; border-bottom: 2px solid var(--accion); }
+.hoja .opciones { display: grid; }
+.hoja .opcion {
+  display: grid; gap: 1px; width: 100%; padding: 12px 10px; text-align: left; cursor: pointer;
+  border: 0; border-radius: 10px; background: none; font-weight: 650;
+  transition: background-color .2s var(--salida);
+}
+.hoja .opcion + .opcion { margin-top: 2px; }
+.hoja .opcion:hover { background: color-mix(in srgb, var(--mostaza) 18%, var(--ficha)); }
+.hoja .opcion small { font-weight: 400; color: var(--tinta-2); font-size: .85rem; }
+.hoja .botones { display: flex; justify-content: flex-end; gap: 10px; }
+.hoja .checks { display: grid; }
+.hoja .checks label { display: flex; align-items: center; gap: 12px; padding: 11px 2px; }
+.hoja .checks label + label { border-top: 1px solid var(--filete); }
+.hoja .checks input { width: 18px; height: 18px; }
+
+/* ---------- Aviso breve ---------- */
+.toast {
+  position: fixed; left: 50%; bottom: calc(var(--nav-alto) + 14px + env(safe-area-inset-bottom)); z-index: 50;
+  display: flex; align-items: center; gap: 16px;
+  max-width: calc(100vw - 32px); padding: 12px 18px;
+  border-radius: 12px; background: var(--tinta); color: var(--caja); font-size: .92rem;
+  box-shadow: 0 14px 30px -12px rgb(0 0 0 / .45);
+  transform: translate(-50%, 14px); opacity: 0; pointer-events: none;
+  transition: opacity .25s var(--salida), transform .25s var(--salida);
+}
+.toast.visible { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+.toast button { border: 0; background: none; color: var(--mostaza); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 4px; }
+@media (min-width: 900px) { .toast { bottom: 24px; left: calc(50% + var(--lateral) / 2); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* La pila: el borde de la ficha siguiente asoma bajo la tarjeta */
+.fichas, .lista-recetas, .tarjeta-vacia { position: relative; }
+.fichas::after, .tarjeta-vacia::after {
+  content: ""; position: absolute; z-index: -1; left: 14px; right: 14px; bottom: -7px; height: 20px;
+  border-radius: 0 0 var(--radio) var(--radio);
+  background: color-mix(in srgb, var(--ficha) 82%, var(--filete)); box-shadow: var(--sombra-ficha);
+}
+.seccion, .tablero-vacio { isolation: isolate; }
+
+/* Separadores de zona en Inicio: enlaces a cada zona */
+a.pestana { text-decoration: none; }
+.pestana[aria-current="true"] { background: var(--ficha); font-weight: 700; padding-top: 12px; padding-bottom: 10px; transform: none; }
+.pestana[aria-current="true"] .n { background: var(--sep); }
+
+/* Las tres cuentas */
+.cuentas-ficha {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  background: var(--ficha); border-radius: var(--radio); box-shadow: var(--sombra-ficha);
+}
+.cuentas-ficha div { display: grid; gap: 2px; padding: 16px 18px; }
+.cuentas-ficha div + div { border-left: 1px solid var(--filete); }
+.cuentas-ficha b { font-family: var(--rotulo); font-size: 2rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.cuentas-ficha span { font-size: .84rem; color: var(--tinta-2); }
+.cuentas-ficha .urgente b { color: var(--urgente-legible, var(--urgente)); }
+.cuentas-ficha .pronto b { color: var(--pronto); }
+
+/* Vacío: la caja ya está ahí, esperando su primera ficha */
+.tarjeta-vacia { padding: 34px 28px 30px; }
+.tarjeta-vacia .vacio { padding: 0; }
+
+.nav-extra { display: none; }
+@media (min-width: 900px) { .nav-extra { display: inline; } }
+.ver-todo { justify-self: end; margin-top: 14px; font-size: .92rem; font-weight: 600; }
+
+/* Dentro de la tarjeta vacía el contenido no dibuja su propia ficha */
+.tarjeta-vacia > .vacio, .tarjeta-vacia > .secundario { padding: 0; background: none; box-shadow: none; border-radius: 0; }
+
+/* ---------- Ventana instalada: Window Controls Overlay ----------
+   La barra de título se vuelve parte de la caja: la tapa sigue hasta arriba
+   y el resto es el cartón; se puede arrastrar la ventana desde ahí. */
+.barra-ventana { display: none; }
+@media (display-mode: window-controls-overlay) {
+  .barra-ventana {
+    position: fixed; z-index: 40;
+    left: env(titlebar-area-x, 0); top: env(titlebar-area-y, 0);
+    width: env(titlebar-area-width, 100%); height: env(titlebar-area-height, 33px);
+    display: flex; align-items: center; gap: 10px; padding: 0 16px;
+    background: var(--caja);
+    font-size: .8rem; font-weight: 600; color: var(--tinta);
+    app-region: drag; -webkit-app-region: drag; user-select: none;
+  }
+  .barra-ventana .secundario { font-weight: 400; }
+  .app { padding-top: env(titlebar-area-height, 33px); }
+  .navegacion { top: env(titlebar-area-height, 33px); }
+}
+@media (display-mode: window-controls-overlay) and (min-width: 900px) {
+  .barra-ventana { background: linear-gradient(90deg, var(--tapa) 0 var(--lateral), var(--caja) var(--lateral)); }
+  .barra-ventana span:first-child { width: calc(var(--lateral) - 26px); color: var(--tapa-texto); }
+}
+.receta-detalle .compartir { justify-self: start; margin-top: 6px; }
