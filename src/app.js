@@ -74,6 +74,8 @@ async function iniciar() {
   });
 
   // Pide al navegador no borrar la nevera si falta espacio (se ignora si no hay soporte).
+  // Se registra antes de cargar datos para que la app funcione sin conexión aunque la carga falle.
+  registrarServiceWorker();
   navigator.storage?.persist?.().catch(() => {});
   await model.cargar();
   recibirProtocolo();
@@ -98,7 +100,6 @@ async function iniciar() {
     if (document.visibilityState === 'visible') actual?.refrescar();
   });
 
-  registrarServiceWorker();
   revisarAvisoDiario(model);
 }
 
