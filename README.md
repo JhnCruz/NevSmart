@@ -38,6 +38,18 @@ vida = vida_base[alimento][zona] × factor_estado × factor_madurez × factor_pe
 
 > Las vidas útiles son orientativas. La app lo indica en Ajustes y en la política de privacidad.
 
+## Publicar en Render
+
+`render.yaml` deja todo listo como **sitio estático** (plan gratuito, HTTPS automático):
+
+1. Sube los cambios a GitHub (`git push`).
+2. En [render.com](https://render.com): **New › Blueprint**, elige el repositorio `NevSmart` y acepta.
+3. Render copia solo los archivos de la app a `dist/` y la publica en `https://nevsmart.onrender.com` (o el nombre libre que te asigne).
+
+Detalles ya configurados: `sw.js`, `index.html` y el manifest se sirven con `Cache-Control: no-cache` para que las actualizaciones lleguen; el manifest va con su tipo `application/manifest+json`.
+
+Esa URL pública es la que se usa en [PWABuilder](https://www.pwabuilder.com) para generar el paquete de la Microsoft Store.
+
 ## Integración con Windows y Microsoft Edge
 
 | Función | Dónde está | Cómo probarla |

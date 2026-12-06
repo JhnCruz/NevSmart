@@ -1,0 +1,32 @@
+# Render Blueprint: NevSmart como sitio estático (gratis, HTTPS incluido).
+# En Render: New › Blueprint › elige este repositorio.
+services:
+  - type: web
+    name: nevsmart
+    runtime: static
+    # Publica solo lo que usa la app (sin tests, docs ni archivos de diseño).
+    buildCommand: >-
+      rm -rf dist && mkdir dist &&
+      cp -r index.html privacidad.html manifest.webmanifest sw.js styles src data assets widgets dist/
+    staticPublishPath: ./dist
+    pullRequestPreviewsEnabled: false
+    headers:
+      # El service worker y el manifest deben revisarse siempre para que lleguen las actualizaciones.
+      - path: /sw.js
+        name: Cache-Control
+        value: no-cache
+      - path: /manifest.webmanifest
+        name: Cache-Control
+        value: no-cache
+      - path: /manifest.webmanifest
+        name: Content-Type
+        value: application/manifest+json
+      - path: /index.html
+        name: Cache-Control
+        value: no-cache
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
